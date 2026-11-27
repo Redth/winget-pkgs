@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+PackageIdentifier: Maui.Sherpa
+PackageVersion: 0.20.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/Redth/MAUI.Sherpa/releases/download/v0.20.0/MAUI-Sherpa.Setup.win-x64.exe
+    InstallerSha256: f8d82b9bb43fab409f0cbca7a2b9153839e9141109c85ce16ae0bc2bbe7d1432
+  - Architecture: arm64
+    InstallerUrl: https://github.com/Redth/MAUI.Sherpa/releases/download/v0.20.0/MAUI-Sherpa.Setup.win-arm64.exe
+    InstallerSha256: eae5f83c57975e18d75644358bbabc2729489676d8ef8be7a55c816d8c88bbfd
+ManifestType: installer
+ManifestVersion: 1.12.0
+
